@@ -2,6 +2,10 @@
 
 An open-source technical book that starts from the meta-questions of diagnostics, goes straight through the ISO 14229 specification and the AUTOSAR DCM source code, and ends with building a teaching-grade UDS stack by hand.
 
+<p align="center">
+  <a href="../README.md"><img src="../assets/lang-zh.svg" alt="中文" height="30"></a>&nbsp;&nbsp;&nbsp;<a href="README.md"><img src="../assets/lang-en-active.svg" alt="English" height="30"></a>
+</p>
+
 > 🌐 Chinese version: [uds-book (中文)](../README.md). Chinese chapters live in [`chapters/`](../chapters/).
 
 ## Read Online

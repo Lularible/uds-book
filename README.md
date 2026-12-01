@@ -2,6 +2,12 @@
 
 一本从诊断元问题出发，直通ISO 14229协议规范与AUTOSAR DCM源码、再到亲手实现UDS栈的开源技术书。
 
+<p align="center">
+  <a href="README.md"><img src="assets/lang-zh-active.svg" alt="中文" height="30"></a>&nbsp;&nbsp;&nbsp;<a href="en/README.md"><img src="assets/lang-en.svg" alt="English" height="30"></a>
+</p>
+
+> 🌐 English version: [uds-book (EN)](en/README.md)。English chapters live in [`en/chapters/`](en/chapters/)。
+
 ## 在线阅读
 
 [📖 在线浏览本书](https://web-l.github.io/lularible-books/uds-book/index.html)
